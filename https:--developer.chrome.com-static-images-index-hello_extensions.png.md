@@ -1,0 +1,1 @@
+https://developer.chrome.com/static/images/index/hello_extensions.png
